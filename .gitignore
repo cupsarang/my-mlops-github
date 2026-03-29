@@ -12,6 +12,7 @@ iris/
 # 로컬 실험 기록 및 모델 저장소 (서버를 사용한다면 로컬 데이터는 올리지 않음)
 mlruns/
 mlruns.db
+mlflow/
 mlflow.db
 artifacts/
 mlartifacts/
