@@ -41,12 +41,12 @@ for params in param_list:
     pipe.fit(X_train, y_train)
     acc = accuracy_score(y_test, pipe.predict(X_test))
     train_acc = accuracy_score(y_train, pipe.predict(X_train))
-    joblib.dump(pipe, f"pipeline_n{params['n_estimators']}_d{params['max_depth']}.pkl")   
+    joblib.dump(pipe, f"model/pipeline_n{params['n_estimators']}_d{params['max_depth']}.pkl")   
     run_results.append({
         "run_name": run_name,
         "accuracy": acc,
         "train_acc": train_acc,
-        "model_uri": f"pipeline_n{params['n_estimators']}_d{params['max_depth']}.pkl"
+        "model_uri": f"model/pipeline_n{params['n_estimators']}_d{params['max_depth']}.pkl"
     }) 
     
     #결과 출력 

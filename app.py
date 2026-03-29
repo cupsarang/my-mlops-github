@@ -24,7 +24,7 @@ class IrisInput(BaseModel):
     petal_length: float
     petal_width: float
 
-iris_classes = ["setosa", "versicolor", "virginica"]
+iris_classes = ["setosa", "versicolor", "virginica"] # 0, 1, 2 에 따른 명령
 
 # 3. 엔드포인트 설정
 @app.get("/")
